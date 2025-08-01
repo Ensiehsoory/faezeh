@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" integrity="sha384-dpuaG1suU0eT09tx5plTaGMLBsfDLzUCCUXOY2j/LSvXYuG6Bqs43ALlhIqAJVRb" crossorigin="anonymous">
+<link rel="stylesheet" href="./stayle.css">
+</head>
+<body>
+        <nav class="navbar navbar-expand-sm navbar-light bg-light">
+  <div class="container d-flex align-items-center justify-content-between">
+    <a class="navbar-brand" href="#">
+      <img src="./img/لوگو.svg" alt="لوگو">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ournavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-between" id="ournavbar">
+      <ul class="navbar-nav mr-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link">صفحه اصلی</a></li>
+        <li class="nav-item"><a href="for.html" class="nav-link">فروشگاه</a></li>
+        <li class="nav-item"><a href="dar.html" class="nav-link">درباره ما</a></li>
+        <li class="nav-item"><a href="tab.html" class="nav-link">ثبت شکایات</a></li>
+        <li class="nav-item"><a href="er.html" class="nav-link">ارتباط با ما</a></li>
+        <li class="nav-item"><a href="gha.html" class="nav-link">قوانین خرید</a></li>
+        <li class="nav-item"><a href="rah.html" class="nav-link">راهنمای خرید</a></li>
+      </ul>
+      <div class="call d-flex align-items-center">
+        <a href="er.html" class="contact-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24">
+            <path d="M16.57 22a2 2 0 0 0 1.43-.59l2.71-2.71a1 1 0 0 0 0-1.41l-4-4a1 1 0 0 0-1.41 0l-1.6 1.59a7.55 7.55 0 0 1-3-1.59 7.62 7.62 0 0 1-1.59-3l1.59-1.6a1 1 0 0 0 0-1.41l-4-4a1 1 0 0 0-1.41 0L2.59 6A2 2 0 0 0 2 7.43 15.28 15.28 0 0 0 6.3 17.7 15.28 15.28 0 0 0 16.57 22zM6 5.41 8.59 8 7.3 9.29a1 1 0 0 0-.3.91 10.12 10.12 0 0 0 2.3 4.5 10.08 10.08 0 0 0 4.5 2.3 1 1 0 0 0 .91-.27L16 15.41 18.59 18l-2 2a13.28 13.28 0 0 1-8.87-3.71A13.28 13.28 0 0 1 4 7.41zM20 11h2a8.81 8.81 0 0 0-9-9v2a6.77 6.77 0 0 1 7 7z"/>
+            <path d="M13 8c2.1 0 3 .9 3 3h2c0-3.22-1.78-5-5-5z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="container-xxl mt-5">
+        <div class="d-flex justify-content-between align-items-center">
+          <div class="dropdown d-flex align-items-center">
+            <button class="btn btn-primary dropdown-toggle" type="button"  data-bs-toggle="dropdown">دسته بندی محصولات</button>
+            <ul class="dropdown-menu">
+              <li><a href="mahsol-b.html" class="dropdown-item">ابزار برقی</a></li>
+              <li><a href="mahsol-om.html" class="dropdown-item">ابزارعمومی</a></li>
+              <li><a href="mahsol-ka.html" class="dropdown-item">ابزار کارگاهی</a></li>
+              <li><a href="mahsol-a.html" class="dropdown-item">ابزار اندازه گیری</a></li>
+            </ul>
+          </div>
+            <div class="search-box flex-grow-1 align-items-center d-flex input-group">
+              <input type="text" class="form-control" name="" id="" placeholder="محصول مورد نظر را جست جو کنید ...">
+              <samp class="d-flex align-items-center input-group-text"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M10 18a7.952 7.952 0 0 0 4.897-1.688l4.396 4.396 1.414-1.414-4.396-4.396A7.952 7.952 0 0 0 18 10c0-4.411-3.589-8-8-8s-8 3.589-8 8 3.589 8 8 8zm0-14c3.309 0 6 2.691 6 6s-2.691 6-6 6-6-2.691-6-6 2.691-6 6-6z"></path><path d="M11.412 8.586c.379.38.588.882.588 1.414h2a3.977 3.977 0 0 0-1.174-2.828c-1.514-1.512-4.139-1.512-5.652 0l1.412 1.416c.76-.758 2.07-.756 2.826-.002z"></path></svg></samp>
+            </div>
+            <div class="d-flex gap-2" >
+              <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><path d="M12 2a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 8a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm9 11v-1a7 7 0 0 0-7-7h-4a7 7 0 0 0-7 7v1h2v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1z"></path></svg></a>
+              <a href="#"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg></a>
+            </div>
+        </div>
+      </div>
+       <div class="accordion-collapse" data-bs-parent="#accordionExample" id="mahsol-o">
+        <div class="container-xxl mt-4  " id="box">
+          <div class="row justify-content-center " >
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal1">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/696-1200f701-torqe-wrench.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر تقه ای و جغجغه ای سری BA برند HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">32,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal2">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/2.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر تقه ای سری FD برند HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">69,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal3">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/3.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر تقه ای سری KF قفل دار HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">80,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal4">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/4.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر تقه ای سری HM برند HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">35,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+      <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal5">
+       <a href="#" class="mahsol">
+         <img src="./img/محصولات/5.jpg" alt="" class="img">
+         <h5 class="mahsol-text">ترکمتر سَری خور حرفه ای سری KM برند HEZBURN</h5>
+       <div class="gh">
+         <h6 class="mahsol-brand">هزبرن</h6>
+         <p class="mahsol-h">103,000,000 ریال</p>
+       </div>
+       </a>
+      </div>
+      <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal6">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/6.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر سری خور سری ES برند HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">60,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal7">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/7.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر ساعتی هزبرن سری MA</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">185,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m"data-bs-toggle="modal" data-bs-target="#productModal8">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/8.jpg" alt="" class="img">
+          <h5 class="mahsol-text">ترکمتر دسته پیچ گوشتی سری ZD برند HEZBURN</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">هزبرن</h6>
+          <p class="mahsol-h">89,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal9">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/9.jpg" alt="" class="img">
+          <h5 class="mahsol-text">زاویه سنج ترکمتر 3/4 درایو مگنتی DANA PLUS</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">دانا پلاس</h6>
+          <p class="mahsol-h">23,700,000 ریال</p>
+        </div>
+        </a>
+       </div>
+       <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal10">
+        <a href="#" class="mahsol">
+          <img src="./img/محصولات/10.jpg" alt="" class="img">
+          <h5 class="mahsol-text">مولتی پلایر تبدیل 1/2 به 1 اینچ FORCE</h5>
+        <div class="gh">
+          <h6 class="mahsol-brand">فورس</h6>
+          <p class="mahsol-h">275,000,000 ریال</p>
+        </div>
+        </a>
+       </div>
+          <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal11">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/11.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر تبدیل درایو 3/4 به 1اینچ HEZBURN</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">هزبرن</h6>
+              <p class="mahsol-h">390,000,000 ریال</p>
+            </div>
+            </a>
+          </div>
+          <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal112">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/12.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر تبدیل درایو 1/2 به 1اینچ HEZBURN</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">هزبرن</h6>
+              <p class="mahsol-h">1,350,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal13">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/13.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری GST</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">13,800,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal14">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/14.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری PDX</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">9,220,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal15">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/15.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری GSR</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">5,550,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal16">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/16.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری GSR</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">5,550,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal17">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/17.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری DTM</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">1,650,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal18">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/18.jpg" alt="" class="img">
+              <h5 class="mahsol-text">مولتی پلایر برقی TONE سری DTM</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">1,650,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+           <div class="col-md-3 container_m" data-bs-toggle="modal" data-bs-target="#productModal19">
+            <a href="#" class="mahsol">
+              <img src="./img/محصولات/20.jpg" alt="" class="img">
+              <h5 class="mahsol-text">پولی کش سه شاخ هیدرولیکی پمپ سرخود FORCE</h5>
+            <div class="gh">
+              <h6 class="mahsol-brand">تن</h6>
+              <p class="mahsol-h">1,250,000,000 ریال</p>
+            </div>
+            </a>
+           </div>
+              </div>
+            </div>
+            <div class="modal fade " id="productModal1">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/696-1200f701-torqe-wrench.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" > ترکمتر تقه ای و جغجغه ای سری BA برند HEZBURN</h3> 
+                   <p class="text-p">کد محصول: ...H701</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">ترکمتر تقه ای</li>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">قابلیت حفظ طولانی مدت کالیبراسیون</li>
+                   <li class="v-model">دارای سری جغجغه ای 24 دنده</li>
+                   <li class="v-model">دقت بسیار بالا</li>
+                 </ul>
+               </div>
+               <table>
+                <thead >
+                  <tr>
+                    <th>کد فنی</th>
+                    <th>	درایو(INCH)	</th>
+                    <th>گشتاور(N.M)</th>
+                    <th>	گشتاور(KG.M)</th>
+                    <th>طول(MM) </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td> 7012025</td>
+                    <td>"1/4</td>
+                    <td>25-5</td>
+                    <td>0.5-2.5</td>
+                    <td>	280</td>
+                  </tr>
+                  <tr>
+                    <td>7013025</td>
+                    <td>"3/8</td>
+                    <td>5-25</td>
+                    <td>0.5-2.5</td>
+                    <td>280</td>
+                  </tr>
+                  <tr>
+                    <td>7013110</td>
+                    <td>"3/8</td>
+                    <td>10-110</td>
+                    <td>1-11</td>
+                    <td>370</td>
+                  </tr>
+                </tbody>
+              </table>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">32,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal2">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/2.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" >ترکمتر تقه ای سری FD برند HEZBURN</h3> 
+                   <p class="text-p">کد محصول: ...H702</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">قابلیت حفظ طولانی مدت کالیبراسیون</li>
+                   <li class="v-model">دقت بسیار بالا</li>
+                   <li class="v-model">دارای چهار واحد مقیاس تنظیم (نیوتن متر،کیلوگرم متر،اینچ پوند و فوت پوند)</li>
+                   <li class="v-model">ساخت تایوان، تحت لیسانس کشور سوئد</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">69,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal3">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/3.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" >ترکمتر تقه ای سری KF قفل دار HEZBURN</h3> 
+                   <p class="text-p"></p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">جغجغه 48 دنده</li>
+                   <li class="v-model">دقت بسیار بالا</li>
+                   <li class="v-model">کاملا حرفه ای با قابلیت چپ گرد و راست گرد</li>
+                   <li class="v-model">دارای دو واحد مقیاس تنظیم ( نیوتن متر و فوت پوند)</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">390,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal4">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/4.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" >ترکمتر تقه ای سری HM برند HEZBURN</h3> 
+                   <p class="text-p">کد محصول: ...H711HM</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">دقت بسیار بالا </li>
+                   <li class="v-model">دسته آج دار بدون لغزش</li>
+                   <li class="v-model">کاملا حرفه ای با قابلیت چپ گرد و راست گرد</li>
+                   <li class="v-model">دارای سه  واحد مقیاس تنظیم ( نیوتن متر، کیلوگرم متر و فوت پوند)</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">35,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal5">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/5.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" > ترکمتر سَری خور حرفه ای سری KM برند HEZBURN</h3> 
+                   <p class="text-p"> کد محصول: ...H706</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">با قابلیت تعویض سری</li>
+                   <li class="v-model">با دسته قفل کن اتوماتیک</li>
+                   <li class="v-model">دقت بسیار بالا</li>
+                   <li class="v-model">دارای دو واحد مقیاس تنظیم(نیوتن متر و فوت پوند)</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">112,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal6">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/6.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" >ترکمتر سری خور سری ES برند HEZBURN</h3> 
+                   <p class="text-p">کد محصول: ...71209</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">ترکمتر سری خور هزبرن</li>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">با قابلیت تعویض سری</li>
+                   <li class="v-model">دقت بسیار بالا</li>
+                   <li class="v-model">قابلیت تنظیم روی یک گشتاور به وسیله آچار</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">60,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal7">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/7.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" > ترکمتر ساعتی هزبرن سری MA</h3> 
+                   <p class="text-p">کد محصول: ...H710</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">دقت بسیار بالا تا 0/5 درصد</li>
+                   <li class="v-model">واحد مقیاس تنظیم بر اساس نیوتن متر </li>
+                   <li class="v-model">جنس بدنه از آلیاژ کروم وانادیوم </li>
+                   <li class="v-model">دارای عقربه هرزگرد برای نمایش حداکثر گشتاور</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">185,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal8">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/8.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" > ترکمتر دسته پیچ گوشتی سری ZD برند HEZBURN</h3> 
+                   <p class="text-p">نام محصول:H79682700</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">ترکمتر دسته پیچ گوشتی هزبرن</li>
+                   <li class="v-model">بیت هولدر 1/4 درایو</li>
+                   <li class="v-model">دارای برگه تائیدیه کالیبراسیون</li>
+                   <li class="v-model">قابلیت حفظ طولانی مدت کالیبراسیون</li>
+                   <li class="v-model">دو واحد مقیاس تنظیم(نیوتن متر و اینچ پوند)</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">89,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+             <div class="modal fade " id="productModal9">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+        <img src="./img/محصولات/9.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" > زاویه سنج ترکمتر 3/4 درایو مگنتی DANA PLUS</h3> 
+                   <p class="text-p">نام محصول:H79682700</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul>
+                   <li class="v-model">مناسب بکس های 3/4 اینچ درایو</li>
+                   <li class="v-model">دارای گیج مسطح 360 درجه برای اندازه گیری</li>
+                   <li class="v-model">آهنربای قوی</li>
+                   <li class="v-model">شیلنگ انعطاف پدیر</li>
+                   <li class="v-model">اندازه گیری آسان</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">23,700,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+           <div class="modal fade " id="productModal10">
+            <div class="modal-dialog ">
+         <div class="modal-content">
+         <div class="modal-header ">
+        <img src="./img/محصولات/10.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+         </div>
+             <div class="col-md-4">
+               <h3 class="text-m" >مولتی پلایر تبدیل 1/2 به 1 اینچ FORCE</h3> 
+                 <p class="text-p">نام محصول:H79682700</p>
+               <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+               <ul class="ul_modal">
+                 <li class="v-model">Max. InputTorque  (نیوتن متر 167)</li>
+                 <li class="v-model">Max. Output Torque (نیوتن متر 2000)</li>
+                 <li class="v-model">ضریب افزایش گشتاور 1 به 9</li>
+                 <li class="v-model">تبدیل درایو 1/2 به 1 اینچ</li>
+                 <li class="v-model">مجهزبه زنجیره چرخ دنده اپیسیکلیک</li>
+               </ul>
+             </div>
+               <div class="gheimat">
+                 <h6 class="text-5">قیمت نهایی:</h6>
+                 <h6 class="text-5">275,000,000 ریال</h6>
+               </div>
+                </form>
+                 <button class="button_modal">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                 </button>
+           </div>
+         </div>
+         </div>
+                <div class="modal fade " id="productModal11">
+                   <div class="modal-dialog ">
+                <div class="modal-content">
+                <div class="modal-header ">
+             <img src="./img/محصولات/11.jpg" alt="" class="img-fluid">
+             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+                </div>
+                    <div class="col-md-4">
+                      <h3 class="text-m" >مولتی پلایر تبدیل درایو 3/4 به 1اینچ HEZBURN </h3> 
+                        <p class="text-p">نام محصول:H79682700</p>
+                      <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                      <ul class="ul_modal">
+                        <li class="v-model">Max. InputTorque  (نیوتن متر 540)</li>
+                        <li class="v-model">Max. Output Torque (نیوتن متر 2700)</li>
+                        <li class="v-model">ضریب افزایش گشتاور 1 به 5</li>
+                        <li class="v-model">مجهزبه زنجیره چرخ دنده اپیسیکلیک</li>
+                        <li class="v-model">جنس بدنه آلیاژ فولادی</li>
+                      </ul>
+                    </div>
+                      <div class="gheimat">
+                        <h6 class="text-5">قیمت نهایی:</h6>
+                        <h6 class="text-5">390,000,000 ریال</h6>
+                      </div>
+                       </form>
+                        <button class="button_modal">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                        </button>
+                  </div>
+                </div>
+                </div>
+                <div class="modal fade " id="productModal12">
+                  <div class="modal-dialog ">
+               <div class="modal-content">
+               <div class="modal-header ">
+              <img src="./img/محصولات/12.jpg" alt="" class="img-fluid">
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+               </div>
+                   <div class="col-md-4">
+                     <h3 class="text-m" > مولتی پلایر تبدیل درایو 1/2 به 1اینچ HEZBURN</h3> 
+                       <p class="text-p">نام محصول:H79682700</p>
+                     <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                     <ul class="ul_modal">
+                       <li class="v-model">Max. InputTorque  (نیوتن متر 173)</li>
+                       <li class="v-model">Max. Output Torque (نیوتن متر 4500)</li>
+                       <li class="v-model">ضریب افزایش گشتاور 1 به 26</li>
+                       <li class="v-model">مجهزبه زنجیره چرخ دنده اپیسیکلیک</li>
+                       <li class="v-model">جنس بدنه آلیاژ فولادی</li>
+                     </ul>
+                   </div>
+                     <div class="gheimat">
+                       <h6 class="text-5">قیمت نهایی:</h6>
+                       <h6 class="text-5">1,350,000,000 ریال</h6>
+                     </div>
+                      </form>
+                       <button class="button_modal">
+                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                       </button>
+                 </div>
+               </div>
+               </div>
+               <div class="modal fade " id="productModal13">
+                <div class="modal-dialog ">
+             <div class="modal-content">
+             <div class="modal-header ">
+            <img src="./img/محصولات/13.jpg" alt="" class="img-fluid">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+             </div>
+                 <div class="col-md-4">
+                   <h3 class="text-m" >مولتی پلایر برقی TONE سری GST</h3> 
+                     <p class="text-p">نام محصول:H79682700</p>
+                   <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                   <ul class="ul_modal">
+                     <li class="v-model"> گشتاور10000 -2400 نیوتن متر</li>
+                     <li class="v-model">درایو : 1 اینچ</li>
+                     <li class="v-model"> دقت : 5%±</li>
+                     <li class="v-model">جریان الکتریکی : 12 آمپر</li>
+                     <li class="v-model">اختلاف پتانسیل : 230 ولت</li>
+                   </ul>
+                 </div>
+                   <div class="gheimat">
+                     <h6 class="text-5">قیمت نهایی:</h6>
+                     <h6 class="text-5">13,800,000,000 ریال</h6>
+                   </div>
+                    </form>
+                     <button class="button_modal">
+                       <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                     </button>
+               </div>
+             </div>
+             </div>
+             <div class="modal fade " id="productModal14">
+              <div class="modal-dialog ">
+           <div class="modal-content">
+           <div class="modal-header ">
+          <img src="./img/محصولات/14.jpg" alt="" class="img-fluid">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+           </div>
+               <div class="col-md-4">
+                 <h3 class="text-m" >مولتی پلایر برقی TONE سری PDX</h3> 
+                   <p class="text-p">نام محصول:H79682700</p>
+                 <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+                 <ul class="ul_modal">
+                   <li class="v-model">میزان گشتاور : 5000-2000 نیوتن متر</li>
+                   <li class="v-model">ضریب افزایش کشتاور: 1 به 2/5</li>
+                   <li class="v-model"> جریان الکتریکی : 12 آمپر</li>
+                   <li class="v-model"> اختلاف پتانسیل : 115 ولت</li>
+                   <li class="v-model">توان مصرف برق : 1350 وات</li>
+                 </ul>
+               </div>
+                 <div class="gheimat">
+                   <h6 class="text-5">قیمت نهایی:</h6>
+                   <h6 class="text-5">9,220,000,000 ریال</h6>
+                 </div>
+                  </form>
+                   <button class="button_modal">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                   </button>
+             </div>
+           </div>
+           </div>
+           <div class="modal fade " id="productModal15">
+            <div class="modal-dialog ">
+         <div class="modal-content">
+         <div class="modal-header ">
+        <img src="./img/محصولات/15.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+         </div>
+             <div class="col-md-4">
+               <h3 class="text-m" >مولتی پلایر برقی TONE سری GSR</h3> 
+                 <p class="text-p">نام محصول:H79682700</p>
+               <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+               <ul class="ul_modal">
+                 <li class="v-model">میزان گشتاور : 2100-1000 نیوتن متر</li>
+                 <li class="v-model"> جریان الکتریکی : 6 آمپر</li>
+                 <li class="v-model"> اختلاف پتانسیل : 230 ولت</li>
+                 <li class="v-model">توان مصرف برق : 1350 وات</li>
+                 <li class="v-model"> درایو : 1 اینچ</li>
+               </ul>
+             </div>
+               <div class="gheimat">
+                 <h6 class="text-5">قیمت نهایی:</h6>
+                 <h6 class="text-5">5,550,000,000 ریال</h6>
+               </div>
+                </form>
+                 <button class="button_modal">
+                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+                 </button>
+           </div>
+         </div>
+         </div>
+         <div class="modal fade " id="productModal16">
+          <div class="modal-dialog ">
+        <div class="modal-content">
+        <div class="modal-header ">
+        <img src="./img/محصولات/16.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+        </div>
+           <div class="col-md-4">
+             <h3 class="text-m" >مولتی پلایر برقی TONE سری DTM</h3> 
+               <p class="text-p">نام محصول:H79682700</p>
+             <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+             <ul class="ul_modal">
+               <li class="v-model">گشتاور2160 -840 نیوتن متر</li>
+               <li class="v-model">درایو : 1 اینچ</li>
+               <li class="v-model">ضریب افزایش گشتاور 1 به 2/57</li>
+               <li class="v-model">دقت : 3%±</li>
+               <li class="v-model"> جنس بدنه: فلز</li>
+             </ul>
+           </div>
+             <div class="gheimat">
+               <h6 class="text-5">قیمت نهایی:</h6>
+               <h6 class="text-5">1,650,000,000 ریال</h6>
+             </div>
+              </form>
+               <button class="button_modal">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+               </button>
+         </div>
+        </div>
+        </div>
+        <div class="modal fade " id="productModal17">
+          <div class="modal-dialog ">
+        <div class="modal-content">
+        <div class="modal-header ">
+        <img src="./img/محصولات/17.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+        </div>
+           <div class="col-md-4">
+             <h3 class="text-m" >پولی کش سه شاخ هیدرولیکی پمپ سرخود FORCE</h3> 
+               <p class="text-p">نام محصول:H79682700</p>
+             <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+             <ul class="ul_modal">
+               <li class="v-model">فولی کش سه شاخ هیدرولیک پمپ سرخود فورس</li>
+               <li class="v-model">پمپ سر خود با سیستم جک و انتقال پمپ یک پارچه</li>
+               <li class="v-model">جنس بدنه از فولاد تقویت شده</li>
+               <li class="v-model">در سه ظرفیت 10، 12 و 20 تن</li>
+               <li class="v-model">با قابلیت چرخش 360درجه</li>
+             </ul>
+           </div>
+             <div class="gheimat">
+               <h6 class="text-5">قیمت نهایی:</h6>
+               <h6 class="text-5">1,250,000,000 ریال</h6>
+             </div>
+              </form>
+               <button class="button_modal">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+               </button>
+         </div>
+        </div>
+        </div>
+        <div class="modal fade " id="productModal18">
+          <div class="modal-dialog ">
+        <div class="modal-content">
+        <div class="modal-header ">
+        <img src="./img/محصولات/18.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+        </div>
+           <div class="col-md-4">
+             <h3 class="text-m" >پولی کش هیدرولیکی پمپ سر خود DANAPLUS</h3> 
+               <p class="text-p">نام محصول:H79682700</p>
+             <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+             <ul class="ul_modal">
+               <li class="v-model">پولی کش هیدرولیک پمپ سر خود</li>
+               <li class="v-model">برای خارج کردن بلبرینگ و پولی از روی شفت</li>
+               <li class="v-model">جنس بدنه از فولاد تقویت شده</li>
+               <li class="v-model">دارای قابلیت چرخش 360 درجه</li>
+               <li class="v-model">ظرفیت : 5، 10 و 20 تن</li>
+             </ul>
+           </div>
+             <div class="gheimat">
+               <h6 class="text-5">قیمت نهایی:</h6>
+               <h6 class="text-5">89,000,000 ریال</h6>
+             </div>
+              </form>
+               <button class="button_modal">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+               </button>
+         </div>
+        </div>
+        </div>
+        <div class="modal fade " id="productModal19">
+          <div class="modal-dialog ">
+        <div class="modal-content">
+        <div class="modal-header ">
+        <img src="./img/محصولات/19.jpg" alt="" class="img-fluid">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="بستن"></button>
+        </div>
+           <div class="col-md-4">
+             <h3 class="text-m" >آچار آلن L شکل FORCE</h3> 
+               <p class="text-p">نام محصول:H79682700</p>
+             <h4 class="text-3">ویژگی های اصلی محصول:</h4>
+             <ul class="ul_modal">
+               <li class="v-model">اچار آلن L شکل فورس</li>
+               <li class="v-model">برای باز و بست پیچهای آلنی</li>
+               <li class="v-model">در 24 سایز متنوع</li>
+               <li class="v-model">از 1/2 تا 36 میلیمتر</li>
+               <li class="v-model">جنس بدنه از آلیاژ کروم وانادیوم</li>
+             </ul>
+           </div>
+             <div class="gheimat">
+               <h6 class="text-5">قیمت نهایی:</h6>
+               <h6 class="text-5">400,000 ریال</h6>
+             </div>
+              </form>
+               <button class="button_modal">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" style="fill: rgba(0, 0, 0, 1);transform: ;msFilter:;"><circle cx="10.5" cy="19.5" r="1.5"></circle><circle cx="17.5" cy="19.5" r="1.5"></circle><path d="M13 13h2v-2.99h2.99v-2H15V5.03h-2v2.98h-2.99v2H13V13z"></path><path d="M10 17h8a1 1 0 0 0 .93-.64L21.76 9h-2.14l-2.31 6h-6.64L6.18 4.23A2 2 0 0 0 4.33 3H2v2h2.33l4.75 11.38A1 1 0 0 0 10 17z"></path></svg>
+               </button>
+         </div>
+        </div>
+        </div>
+              <footer>
+        <div class=" foor">
+      <div>
+               <h5 class="text_f">  دسترسی سریع</h5> 
+                <ul class="f_ul">
+                <li class="nav-item"><a href="for.html" class="f_link">فروشگاه</a></li>
+        <li class="nav-item"><a href="dar.html" class="f_link">درباره ما</a></li>
+        <li class="nav-item"><a href="tab.html" class="f_link">ثبت شکایات</a></li>
+        <li class="nav-item"><a href="er.html" class="f_link">ارتباط با ما</a></li>
+        <li class="nav-item"><a href="gha.html" class="f_link">قوانین خرید</a></li>
+        <li class="nav-item"><a href="rah.html" class="f_link">راهنمای خرید</a></li>
+                </ul>    
+            </div>   
+<div class="col-md-5 ">
+            <div class="">
+                <h5 class="text_f">ارتباط با ما</h5>
+                <span class="icon_1"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
+                    <path d="M11.5 6a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0Z"/>
+                    <path d="M7.5 9.9V16h1V9.9a4.5 4.5 0 1 0-1 0Z"/>
+                  </svg>
+                  </span>
+                  <p class="f_link">
+                    تهران، خیابان امام خمینی، نرسیده به میدان حر، پلاک ۳۸۷
+                  </p>
+                  <p class="f_link">
+                <span class="icon"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                    <path d="M3.654 1.328a.678.678 0 0 1 .746.134l2.29 2.29c.198.198.26.494.157.75l-.712 1.78a.678.678 0 0 0 .17.73l2.384 2.384a.678.678 0 0 0 .73.17l1.78-.713c.256-.102.552-.04.75.158l2.29 2.29a.678.678 0 0 1 .133.746 8.478 8.478 0 0 1-1.885 2.733c-.548.548-1.267.966-2.107 1.222-1.023.314-2.418.49-4.195-.385-1.65-.798-3.162-2.077-4.458-3.372C.646 9.82-.63 8.308.167 6.658c.874-1.777 1.05-3.172.385-4.195A4.017 4.017 0 0 1 1.774.496a.678.678 0 0 1 .746.133l1.134 1.134a.678.678 0 0 1 .134.746 4.48 4.48 0 0 0-.253 1.81c0 .927.324 1.84.897 2.565z"/>
+                  </svg>
+                  </span > ۰۹۳۶۲۴۶۹۸۲۰</p>
+                <p class="f_link"><span class="icon_2  ">📠</span > ۰۲۱-۶۶۹۵۷۶۰۷</p>
+                <p class="f_link"><span class="icon_3  ">☎</span> ۰۲۱-۶۶۴۹۴۰۰۳</p>
+                <h6 class=" f_link">ساعات پاسخگویی:</h6>
+                <p class=" f_link">شنبه تا چهارشنبه: ۸:۳۰ تا ۱۷</p>
+                <p class=" f_link">پنج‌شنبه: ۸:۳۰ تا ۱۲:۳۰</p>
+            </div>
+              </div>
+              <div>
+        <h5 class="text_f">  شبکه های اجتماعی</h5>
+        <div>
+          <a href="https://instagram.com/f.n.m2805" target="_blank" class="img_f">
+  <img src="https://img.icons8.com/ios-filled/24/000000/instagram-new.png" alt="Instagram" width="24" height="24" >
+</a>
+<a href="https://wa.me/989385648244" target="_blank" class="img_f">
+  <img src="https://img.icons8.com/ios-filled/24/25D366/whatsapp.png" alt="WhatsApp" width="24" height="24">
+</a>
+<a href="https://facebook.com/yourpage" target="_blank" class="img_f">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" width="24" height="24">
+</a>
+<a href="https://t.me/YourChannel" target="_blank" rel="noopener" class="img_f">
+  <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" alt="تلگرام" width="24" height="24">
+</a>
+        </div>
+    </div>
+          
+  </div>
+      </footer>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>

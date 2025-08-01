@@ -1,0 +1,343 @@
+@font-face {
+  font-family: ttf;
+  src: url(./ttf/Vazirmatn-Bold.ttf) format("ttf");
+  src: url(./ttf/Vazirmatn-Light.ttf) format("ttf");
+  src: url(./ttf/Vazirmatn-Medium.ttf) format("ttf");
+}
+h1 , h2{
+  font-family: "Vazirmatn-bold";
+}
+h3,h4{
+  font-family: "Vazimatn-Light";
+}
+h5,h6{
+  font-family: "vazirmatn-medium";
+}
+body{
+  justify-content: center;
+}
+.header{
+    background-color: #fafafa;
+    padding: 15px 0;
+    border-bottom:2px solid #f5f5f5;
+    align-items: center;
+}
+.search-box{
+    position: relative;
+}
+.search-box input{
+    padding-right: 40px;
+}
+.search-box .search-icon{
+    position: absolute;
+    right: 15px;
+    top: 50%;
+}
+.container-1{
+  display: grid;
+}
+.container_m {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+
+  }
+  
+  .mahsol {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    background: #fff;
+    border-radius: 10px;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+    color: #333;
+  }
+  
+  .mahsol:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    transform: translateY(-5px);
+  }
+  
+  .img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .mahsol-text {
+    font-size: 16px;
+    margin: 10px 0;
+    font-weight: bold;
+    color: #0D0131;
+  }
+  
+  .gh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+  }
+  
+  .mahsol-brand {
+    font-size: 14px;
+    color:#B8860B;
+  }
+  
+  .mahsol-h {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0D0131;
+  }
+  .modal-dialog {
+    max-width: 700px; 
+  }
+  
+  .modal-content {
+    padding: 20px;
+    border-radius: 10px;
+    direction: rtl;
+  }
+  
+  .modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  .modal-body {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  
+  .text-m, .text-p, .text-5, .v-model {
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
+  }
+   .text-3{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .text-p{
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+  
+  .ul_modal {
+    padding-right: 0;
+    list-style-position: inside;
+    text-align: right;
+    line-height: 1.8; 
+  }
+  
+  .gheimat {
+    background: #f8f9fa;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    width: 100%;
+    font-size: 16px;
+  }
+  
+  .button_modal {
+    background-color:#2962FF;
+    border: none;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+  .text_ert{
+    color:#000;
+    padding: 40px;
+    text-align: center;
+}
+.section {
+    background: rgba(0, 0, 0, 0.7);
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+.btn_er{
+  background: none;
+  border: 2px solid #d29d5a;
+  color: #d29d5a;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+.btn_er:hover {
+  background: #d29d5a;
+  color: #fff;
+}
+.icon_1{
+color: #d29d5a;
+  margin-left: 10px;
+}
+.head_sh{
+  margin-top: 50px;
+  max-width: 1000;
+}
+.form-container {
+  max-width: 1000;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px auto;
+}
+.form-control {
+  background: #fff;
+  border: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+#box3 ,#box5{
+  margin: 60px 80px 40px 80px;
+}
+.accordion-button:focus, 
+.accordion-button:hover {
+    box-shadow: none !important;
+    outline: none !important;
+}
+.accordion-button::after {
+  display: none !important;
+}
+.accordion-button {
+  text-decoration: none !important;
+  border: none !important;
+}
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+.text_dar{
+  margin: 60px 80px 40px 80px;
+  }
+  .maten_2{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+  .img_ta img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mahsolat_a{
+    align-items: center;
+    justify-content: center;
+}
+.button_sa{
+    color: #0D47A1;
+    background-color: #fff;
+    border: none;
+    border-radius: 5%;
+width: 100%;
+height: 60px;
+white-space: nowrap;
+box-shadow: 3px 3px 3px 3px #BDBDBD;
+}
+.text_sa{
+    color: #1A237E;
+}
+.container_4{
+    background-color: #0D47A1;
+    width: 400px;
+}
+.ca_sa{
+    color: #f7d794;
+    background-color: #1A237E;
+    padding: 100px;
+    border-radius: 10px;
+}
+.button_sar{
+    border: 2px solid #f7d794;
+    color: #f7d794;
+    background: transparent;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+.button_sar:hover{
+    background-color: #f7d794;
+    color: #0D47A1;
+}
+.card_sa{
+    gap: 2px;
+}
+.ghavan_m{
+   background-color: #1A237E;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+.card_gh{
+    display: flex;
+    justify-content: center;
+    background:#fff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    height: 100%;
+}
+.card_gh img{
+text-align: center;
+max-width: 200px;
+margin-bottom: 5px;
+}
+.card_gh_t{
+    color:#fff;
+}
+.img_2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10%;
+}
+.model_mahsol_m{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.text_por{
+ max-width: 1500px;
+border:2px solid #f7d794 ;
+padding: 15px;
+margin: 40px 40px;
+border-radius: 10px;
+}
+.fot_1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.fot_1 img{
+width: 50px;
+}
+table {
+  border-collapse: collapse;
+  border: 2px solid #000; 
+}
+th, td {
+border: 2px solid #000; 
+  padding: 8px;
+  text-align: center;
+}
+thead {
+  border-bottom: 2px solid #000; 
+}
+
+
+
+
